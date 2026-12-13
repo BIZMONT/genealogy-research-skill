@@ -56,7 +56,7 @@ Before searching a village or town, find out:
 This decides which archives, catalogues and languages to use for each period.
 
 ### Recording places
-Write a place as it was at the date of the record: historical name, then district/county, province, and the state of that time. Add the modern name and country in brackets. Example: "Zhovkva, Zhovkva county, Galicia, Austria-Hungary (now Zhovkva, Lviv oblast, Ukraine)".
+In the place field write the place only as it was at the date of the record: historical name, then district/county, province, and the state of that time. Example: "Zhovkva, Zhovkva county, Galicia, Austria-Hungary". Check the administrative belonging yourself against the place's history before writing it; never leave notes like "to verify" in the place field. Don't put the modern name in brackets in the place field: write it as a separate line in the fact's description, e.g. "Тепер: Жовква, Львівська обл., Україна".
 
 ### Sources
 Always use:
@@ -142,7 +142,17 @@ One file for the whole project. For each book/collection: where it is, years, wh
 ## What goes into the tree
 - Only facts and relationships rated **proven**, each with its source. Small confirmed details count too: godparent, witness, surety, residence.
 - Probable links and hypotheses go in only with the user's agreement and an explicit note "assumption, not proven". Otherwise they stay in the register.
-- Oral accounts go in as notes marked "according to relatives, not confirmed", with the user's agreement.
+- Oral accounts go in with the user's agreement, marked with the tag [ЗІ СЛІВ РОДИЧІВ] (see Status tags). Exception: a death within the last 5 years reported by relatives counts as a fact and needs no tag.
+- Data that comes only from the user's own online trees (e.g. their FamilySearch tree) without a record counts as oral: tag [ЗІ СЛІВ РОДИЧІВ] unless a record backs it.
+
+### Status tags
+Mark the status of each deceased person and each unproven fact with a tag in square brackets at the start of the biography or fact description, so it is visible at a glance. Use exactly these tags:
+- [ДОКУМЕНТ]: proven by a cited record.
+- [ЙМОВІРНО]: probable.
+- [ГІПОТЕЗА]: hypothesis.
+- [ЗІ СЛІВ РОДИЧІВ]: oral, not confirmed.
+- [СТ. СТ.]: date is Julian (old style).
+Don't use other wordings ("За словами родичів", "[ПРИПУЩЕННЯ]" and the like); convert old ones to these tags. Never put a tag in a person's name, because it breaks search and matches. For living people only convert existing marks to this format; change nothing else.
 - If a record contradicts relatives' memory (e.g. a different wife's name), keep both versions on one profile until records show they are different people.
 - Never merge people just because names match.
 - Mark people born over 100 years ago with no further data as deceased, so their profiles aren't hidden as living.
