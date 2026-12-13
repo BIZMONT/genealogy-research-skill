@@ -1,0 +1,70 @@
+# Genealogy Research skill for Claude
+
+A Claude skill for researching ancestors and building a documented family tree from parish (metric) books, census and revision lists, and archives. It is strongest for Ukraine and the former Austro-Hungarian, Polish and Russian lands, and works for other regions through FamilySearch and place-by-place source selection.
+
+## What it does
+
+- Asks what you already have: an existing tree, earlier registers and source catalogues, or just what you remember about relatives.
+- Checks how reliable each existing fact is (document or family account).
+- Researches one surname branch at a time.
+- Before searching a place, learns its history: which states it belonged to, old names, parishes by confession. Then picks sources for each period.
+- Searches all name forms: Cyrillic and Latin, Latin/Polish/German/Russian church forms, folk names, clerk errors, surname changes.
+- Keeps a register per branch with full archive citations and links to scans, a source catalogue of what has been checked, and a questions file for relatives.
+- Puts only proven facts into the tree. Hypotheses and family accounts are marked as such and added only with your agreement.
+
+## Install
+
+### Claude.ai and Claude Desktop
+
+1. Download `genealogy-research.zip` from the [latest release](../../releases/latest), or zip the `genealogy-research` folder yourself (the zip must contain the folder, not just the file).
+2. Open **Settings > Capabilities** and make sure **Code execution and file creation** is on.
+3. Under **Skills**, choose **Upload skill** and select the zip.
+4. Turn the skill on.
+
+Menu names can differ between app versions. See Anthropic's help article "Using Skills in Claude" if you can't find them.
+
+### Claude Code
+
+Copy the skill folder into your skills directory:
+
+```bash
+# for all your projects
+git clone https://github.com/BIZMONT/genealogy-research-skill.git
+mkdir -p ~/.claude/skills
+cp -r genealogy-research-skill/genealogy-research ~/.claude/skills/
+
+# or for one project only
+mkdir -p .claude/skills
+cp -r genealogy-research-skill/genealogy-research .claude/skills/
+```
+
+Restart Claude Code. The skill loads when you ask about ancestors or a family tree.
+
+## How to use
+
+Start a chat and say what you want, for example:
+
+- "Help me find my great-grandfather's family. He was born around 1890 near Ternopil."
+- "Here is my GEDCOM file. Check which facts are documented and continue the research."
+- "Let's continue the research. The registers are in my Google Drive folder Genealogy." (needs the Google Drive connector)
+
+Claude will ask questions first, then propose a plan.
+
+## Files the skill creates
+
+| File | What it holds |
+| --- | --- |
+| `<surname>-register.md` | Every bearer of the surname found, with citations and identification reasoning |
+| `surname-index.md` | All surnames across registers |
+| `source-catalogue.md` | Books and collections checked, years, surnames, how much was read |
+| `questions.md` | Questions for relatives, each linked to a record |
+
+You can keep them as local files or in Google Drive.
+
+## Contributing
+
+Suggestions for sources in other countries and corrections are welcome. Open an issue or a pull request.
+
+## License
+
+MIT, see `LICENSE`.
