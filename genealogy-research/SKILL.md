@@ -144,6 +144,10 @@ One file for the whole project. For each book/collection: where it is, years, wh
 - Probable links and hypotheses go in only with the user's agreement and an explicit note "assumption, not proven". Otherwise they stay in the register.
 - Oral accounts go in with the user's agreement, marked with the tag [ЗІ СЛІВ РОДИЧІВ] (see Status tags). Exception: a death within the last 5 years reported by relatives counts as a fact and needs no tag.
 - Data that comes only from the user's own online trees (e.g. their FamilySearch tree) without a record counts as oral: tag [ЗІ СЛІВ РОДИЧІВ] unless a record backs it.
+- If a record contradicts relatives' memory (e.g. a different wife's name), keep both versions on one profile until records show they are different people.
+- Never merge people just because names match.
+- Mark people born over 100 years ago with no further data as deceased, so their profiles aren't hidden as living.
+- After each save in an online tree (MyHeritage, etc.), re-read the profile to confirm it saved. Work at a calm pace to avoid rate limits.
 
 ### Status tags
 Mark the status of each deceased person and each unproven fact with a tag in square brackets at the start of the biography or fact description, so it is visible at a glance. Use exactly these tags:
@@ -153,10 +157,6 @@ Mark the status of each deceased person and each unproven fact with a tag in squ
 - [ЗІ СЛІВ РОДИЧІВ]: oral, not confirmed.
 - [СТ. СТ.]: date is Julian (old style).
 Don't use other wordings ("За словами родичів", "[ПРИПУЩЕННЯ]" and the like); convert old ones to these tags. Never put a tag in a person's name, because it breaks search and matches. For living people only convert existing marks to this format; change nothing else.
-- If a record contradicts relatives' memory (e.g. a different wife's name), keep both versions on one profile until records show they are different people.
-- Never merge people just because names match.
-- Mark people born over 100 years ago with no further data as deceased, so their profiles aren't hidden as living.
-- After each save in an online tree (MyHeritage, etc.), re-read the profile to confirm it saved. Work at a calm pace to avoid rate limits.
 
 ## Living people
 - Don't research living people beyond the basic facts the tree needs (name, birth year, parents, spouse).
