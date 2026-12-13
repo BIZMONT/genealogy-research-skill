@@ -45,6 +45,14 @@ Read the tree (file, GEDCOM, online tree, or the user's description), then:
 - If the place of origin of a surname is unknown, check where the surname clusters (e.g. Ridni for Ukraine) to narrow the search. Treat this as a hint, not evidence.
 - Agree the order of branches with the user.
 
+### Plan each research question
+Before searching for a person, write a short plan in the branch register:
+- The question, specific and answerable (e.g. "Who were Fedot Chubysh's parents?").
+- What is already known, with sources.
+- Which sources could answer it, in priority order (by place history, see Stage 3).
+- What will count as proof.
+Update the plan as findings come in. A routine plan doesn't need the user's approval; just follow it and report.
+
 ## Stage 3. Research a place
 
 ### Learn the place's history first
@@ -104,19 +112,28 @@ For each person look for: birth/baptism, marriage, death/burial (gives age, caus
 
 In each record read everyone, not just the main names: parents, godparents, witnesses, sureties, house number. Relatives often appear there.
 
+When a direct line breaks off, research the FAN circle: family (siblings, in-laws), associates (godparents, witnesses, sureties) and neighbours (same house number, hamlet or street). Their records often name the missing person, their parents or where they came from.
+
 ### Read carefully
 - If a scan is hard to read, give the reading with its uncertainty ("Paraska or Praskovia?") rather than a guess presented as fact. If the environment allows, save a screenshot of that part of the record and attach it to the register entry.
 - For dates before calendar reform, note whether the date is Julian or Gregorian.
 - Note each source's limits: missing years, torn pages, books without the mother's maiden name. Report "not online" or "page missing" instead of "not found".
 
+### Weigh the evidence
+For each record used as evidence, note in the register:
+- **Source:** original (scan of the parish book), derivative (index, transcription, later copy, another person's tree) or authored (published genealogy).
+- **Information:** primary (recorded at the time by someone who knew, e.g. the baptism entry for a birth date) or secondary (recorded later or from hearsay, e.g. age at death, birth date in a later passport). An original record can carry secondary information.
+- **Evidence:** direct (states the fact), indirect (implies it only together with other records) or negative (an expected entry is missing from a book that is complete for that period).
+Weigh by quality, not count: one original record with primary information outweighs several derivatives that repeat each other.
+
 ## Recording
 
 ### Branch register (`<surname>-register.md` or a Drive doc/sheet)
 - Record ALL bearers of the surname found in any source, even with no known link to the tree yet.
-- Every fact carries a full citation: archive, fond-opys-sprava, record number, frame/page, and a direct URL to the scan.
-- For every identification (same person, surname change, parent-child) write the reasoning: which records, what matches, what conflicts.
+- Every fact carries a full citation, from specific to general: the record (type, date, names, record number), the book (archive, fond-opys-sprava, years, parish), frame/page, a direct URL to that frame, and the date accessed. If the record was found through an index or another tree, cite both the index and the original scan.
+- For every identification (same person, surname change, parent-child) write the reasoning: which records, what matches, what conflicts. For anything rated probable or hypothesis, write it as a short proof argument: the question, evidence for, evidence against and gaps, how each conflict is explained, the conclusion and its level.
 - Give each identification a confidence level:
-  - **Proven:** a record states it directly, or several records agree with no conflict.
+  - **Proven:** a record states it directly, or several records agree with no conflict; the available sources were searched reasonably exhaustively, every fact is cited and every conflict is resolved (Genealogical Proof Standard).
   - **Probable:** strong match but some gap or conflict.
   - **Hypothesis:** possible, not shown by records.
   - **Oral:** from relatives, not confirmed.
@@ -137,7 +154,7 @@ Example entry (fictional):
 ```
 
 ### Source catalogue (`source-catalogue.md`)
-One file for the whole project. For each book/collection: where it is, years, which surnames were searched in it, what share was read (e.g. "1850-1870 fully, 1871-1890 births only"), and the date checked. Don't re-read what is already done unless the user asks. Together with the registers, this lets any later session continue without repeating work.
+One file for the whole project. For each book/collection: where it is, years, which surnames were searched in it, what share was read (e.g. "1850-1870 fully, 1871-1890 births only"), negative results (searched, nothing found), and the date checked. Don't re-read what is already done unless the user asks. Together with the registers, this lets any later session continue without repeating work.
 
 ## What goes into the tree
 - Only facts and relationships rated **proven**, each with its source. Small confirmed details count too: godparent, witness, surety, residence.
