@@ -9,8 +9,11 @@ A Claude skill for researching ancestors and building a documented family tree f
 - Researches one surname branch at a time.
 - Before searching a place, learns its history: which states it belonged to, old names, parishes by confession. Then picks sources for each period.
 - Searches all name forms: Cyrillic and Latin, Latin/Polish/German/Russian church forms, folk names, clerk errors, surname changes.
-- Keeps a register per branch with full archive citations and links to scans, a source catalogue of what has been checked, and a questions file for relatives.
-- Puts only proven facts into the tree. Hypotheses and family accounts are marked as such and added only with your agreement.
+- Writes a short plan for each research question: what is known, which sources could answer it, what will count as proof.
+- When a direct line breaks off, searches the person's family, godparents, witnesses and neighbours.
+- Rates every record as evidence (original or derivative source, primary or secondary information, direct, indirect or negative evidence) and writes a short proof argument for anything not yet proven.
+- Keeps a register per branch with full archive citations and links to scans, a source catalogue of what has been checked (including searches that found nothing), and a questions file for relatives.
+- Puts only proven facts into the tree, each cited to the original record. Hypotheses and family accounts are marked with status tags such as [ГІПОТЕЗА] or [ЗІ СЛІВ РОДИЧІВ] and added only with your agreement.
 
 ## Install
 
@@ -59,7 +62,7 @@ Claude will ask questions first, then propose a plan.
 | `source-catalogue.md` | Books and collections checked, years, surnames, how much was read |
 | `questions.md` | Questions for relatives, each linked to a record |
 
-You can keep them as local files or in Google Drive.
+You can keep them as local files or in Google Drive. These are working notes, not sources: the skill never cites or links them in a published tree, GEDCOM or report, only the original records.
 
 ## Contributing
 
