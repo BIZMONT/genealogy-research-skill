@@ -2,6 +2,8 @@
 
 A Claude skill for researching ancestors and building a documented family tree from parish (metric) books, census and revision lists, and archives. It is strongest for Ukraine and the former Austro-Hungarian, Polish and Russian lands, and works for other regions through FamilySearch and place-by-place source selection.
 
+The skill is written in English but is not tied to any language: Claude talks to you and writes registers, reports and status tags in your language.
+
 ## What it does
 
 - Asks what you already have: an existing tree, earlier registers and source catalogues, or just what you remember about relatives.

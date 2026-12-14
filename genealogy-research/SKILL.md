@@ -9,6 +9,8 @@ Use this skill when the user wants to find ancestors, build or extend a family t
 
 Core rule for the whole process: **never invent, adjust or link facts yourself.** Every fact and every relationship is either backed by a cited record or marked as oral account / hypothesis. When in doubt, ask the user.
 
+Language: this skill is not tied to any language. Talk to the user and write registers, questions, reports, tree notes and status tags in the user's language (or the language their existing tree already uses). The tags and labels below are given in English: translate each one once at the start and use exactly that wording for the whole project.
+
 ## Stage 0. Resume or start
 Before anything else, find out whether earlier work exists:
 - Ask the user whether there are registers, a source catalogue, a questions file or a tree from earlier sessions, and where (files, Google Drive, online tree).
@@ -64,7 +66,7 @@ Before searching a village or town, find out:
 This decides which archives, catalogues and languages to use for each period.
 
 ### Recording places
-In the place field write the place only as it was at the date of the record: historical name, then district/county, province, and the state of that time. Example: "Zhovkva, Zhovkva county, Galicia, Austria-Hungary". Check the administrative belonging yourself against the place's history before writing it; never leave notes like "to verify" in the place field. Don't put the modern name in brackets in the place field: write it as a separate line in the fact's description, e.g. "Тепер: Жовква, Львівська обл., Україна".
+In the place field write the place only as it was at the date of the record: historical name, then district/county, province, and the state of that time. Example: "Zhovkva, Zhovkva county, Galicia, Austria-Hungary". Check the administrative belonging yourself against the place's history before writing it; never leave notes like "to verify" in the place field. Don't put the modern name in brackets in the place field: write it as a separate line in the fact's description, e.g. "Now: Zhovkva, Lviv oblast, Ukraine" (in the user's language).
 
 ### Sources
 Always use:
@@ -80,7 +82,7 @@ Use when relevant:
 
 Then add sources by country and period. Starting points, not a complete list:
 - **Ukraine:**
-  - Inspector Duck ("Качиний інспектор", inspector.duckarchive.com): search records and archive descriptions by place and other data; locate archive, fond, opys, sprava and see which years are online.
+  - Inspector Duck (Ukrainian name "Качиний інспектор", inspector.duckarchive.com): search records and archive descriptions by place and other data; locate archive, fond, opys, sprava and see which years are online.
   - Ridni (ridni.org): where a surname is spread across Ukraine today. A hint for where to look, not a record.
   - Regional state archive sites; Wikimedia Commons scans; the Ukrainian "Pam'iat narodu" database for WWII dead.
 - **Poland / former Polish lands:** Geneteka, metryki.genealodzy.pl, szukajwarchiwach.gov.pl, AGAD (eastern Galicia books).
@@ -145,7 +147,7 @@ Example entry (fictional):
 ```
 ### Ivan Koval, b. 1872
 - Birth: 12.03.1872 (Julian), village X, Y county, Galicia, Austria-Hungary.
-  Тепер: X, Z обл., Україна.
+  Now: X, Z oblast, Ukraine.
   Greek Catholic parish of St. Michael.
   Source: <archive>, f. NNN, op. N, spr. NNN, rec. N, fr. N. URL: <link>
   Parents: Mykhailo Koval and Anna (née Senyk). Godparents: Petro Senyk, Maria Senyk.
@@ -160,8 +162,8 @@ One file for the whole project. For each book/collection: where it is, years, wh
 ## What goes into the tree
 - Only facts and relationships rated **proven**, each with its original source (the record itself, not a register). Small confirmed details count too: godparent, witness, surety, residence.
 - Probable links and hypotheses go in only with the user's agreement and an explicit note "assumption, not proven". Otherwise they stay in the register.
-- Oral accounts go in with the user's agreement, marked with the tag [ЗІ СЛІВ РОДИЧІВ] (see Status tags). Exception: a death within the last 5 years reported by relatives counts as a fact and needs no tag.
-- Data that comes only from the user's own online trees (e.g. their FamilySearch tree) without a record counts as oral: tag [ЗІ СЛІВ РОДИЧІВ] unless a record backs it.
+- Oral accounts go in with the user's agreement, marked with the tag [FROM RELATIVES] (see Status tags). Exception: a death within the last 5 years reported by relatives counts as a fact and needs no tag.
+- Data that comes only from the user's own online trees (e.g. their FamilySearch tree) without a record counts as oral: tag [FROM RELATIVES] unless a record backs it.
 - If a record contradicts relatives' memory (e.g. a different wife's name), keep both versions on one profile until records show they are different people.
 - Never merge people just because names match.
 - Mark people born over 100 years ago with no further data as deceased, so their profiles aren't hidden as living.
@@ -169,12 +171,12 @@ One file for the whole project. For each book/collection: where it is, years, wh
 
 ### Status tags
 Mark the status of each deceased person and each unproven fact with a tag in square brackets at the start of the biography or fact description, so it is visible at a glance. Use exactly these tags:
-- [ДОКУМЕНТ]: proven by a cited record.
-- [ЙМОВІРНО]: probable.
-- [ГІПОТЕЗА]: hypothesis.
-- [ЗІ СЛІВ РОДИЧІВ]: oral, not confirmed.
-- [СТ. СТ.]: date is Julian (old style).
-Don't use other wordings ("За словами родичів", "[ПРИПУЩЕННЯ]" and the like); convert old ones to these tags. Never put a tag in a person's name, because it breaks search and matches. For living people only convert existing marks to this format; change nothing else.
+- [DOCUMENT]: proven by a cited record.
+- [PROBABLE]: probable.
+- [HYPOTHESIS]: hypothesis.
+- [FROM RELATIVES]: oral, not confirmed.
+- [O.S.]: date is Julian (Old Style).
+Write them in the user's language, as agreed at the start (see Language). Don't use other wordings ("according to relatives", "[ASSUMPTION]" and the like); convert old ones to these tags. Never put a tag in a person's name, because it breaks search and matches. For living people only convert existing marks to this format; change nothing else.
 
 ## Working files are not sources
 - Registers, the source catalogue, the surname index, `questions.md` and any other files made during the research are working notes for the research only. They are not sources and are not for publication.
