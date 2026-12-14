@@ -144,7 +144,8 @@ Example entry (fictional):
 
 ```
 ### Ivan Koval, b. 1872
-- Birth: 12.03.1872 (Julian), village X, Y county, Galicia, Austria-Hungary (now X, Z oblast, Ukraine).
+- Birth: 12.03.1872 (Julian), village X, Y county, Galicia, Austria-Hungary.
+  Тепер: X, Z обл., Україна.
   Greek Catholic parish of St. Michael.
   Source: <archive>, f. NNN, op. N, spr. NNN, rec. N, fr. N. URL: <link>
   Parents: Mykhailo Koval and Anna (née Senyk). Godparents: Petro Senyk, Maria Senyk.
