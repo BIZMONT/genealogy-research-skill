@@ -157,7 +157,7 @@ Example entry (fictional):
 One file for the whole project. For each book/collection: where it is, years, which surnames were searched in it, what share was read (e.g. "1850-1870 fully, 1871-1890 births only"), negative results (searched, nothing found), and the date checked. Don't re-read what is already done unless the user asks. Together with the registers, this lets any later session continue without repeating work.
 
 ## What goes into the tree
-- Only facts and relationships rated **proven**, each with its source. Small confirmed details count too: godparent, witness, surety, residence.
+- Only facts and relationships rated **proven**, each with its original source (the record itself, not a register). Small confirmed details count too: godparent, witness, surety, residence.
 - Probable links and hypotheses go in only with the user's agreement and an explicit note "assumption, not proven". Otherwise they stay in the register.
 - Oral accounts go in with the user's agreement, marked with the tag [ЗІ СЛІВ РОДИЧІВ] (see Status tags). Exception: a death within the last 5 years reported by relatives counts as a fact and needs no tag.
 - Data that comes only from the user's own online trees (e.g. their FamilySearch tree) without a record counts as oral: tag [ЗІ СЛІВ РОДИЧІВ] unless a record backs it.
@@ -174,6 +174,11 @@ Mark the status of each deceased person and each unproven fact with a tag in squ
 - [ЗІ СЛІВ РОДИЧІВ]: oral, not confirmed.
 - [СТ. СТ.]: date is Julian (old style).
 Don't use other wordings ("За словами родичів", "[ПРИПУЩЕННЯ]" and the like); convert old ones to these tags. Never put a tag in a person's name, because it breaks search and matches. For living people only convert existing marks to this format; change nothing else.
+
+## Working files are not sources
+- Registers, the source catalogue, the surname index, `questions.md` and any other files made during the research are working notes for the research only. They are not sources and are not for publication.
+- Never cite or link them as a source in anything published or shared: an online tree, a GEDCOM, a report or article for relatives or others. Cite the original record instead: archive, fond-opys-sprava, record number, frame/page and the URL to the scan.
+- This covers source fields and notes on tree profiles too: no "see register", "per source catalogue" or links to working files.
 
 ## Living people
 - Don't research living people beyond the basic facts the tree needs (name, birth year, parents, spouse).
