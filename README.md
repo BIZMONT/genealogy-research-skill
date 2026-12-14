@@ -13,7 +13,7 @@ A Claude skill for researching ancestors and building a documented family tree f
 - When a direct line breaks off, searches the person's family, godparents, witnesses and neighbours.
 - Rates every record as evidence (original or derivative source, primary or secondary information, direct, indirect or negative evidence) and writes a short proof argument for anything not yet proven.
 - Keeps a register per branch with full archive citations and links to scans, a source catalogue of what has been checked (including searches that found nothing), and a questions file for relatives.
-- Puts only proven facts into the tree, each cited to the original record. Hypotheses and family accounts are marked with status tags such as [ГІПОТЕЗА] or [ЗІ СЛІВ РОДИЧІВ] and added only with your agreement.
+- Puts only proven facts into the tree, each cited to the original record. Hypotheses and family accounts are marked with status tags and added only with your agreement.
 
 ## Install
 
