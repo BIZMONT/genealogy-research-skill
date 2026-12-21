@@ -11,7 +11,7 @@ Core rule for the whole process: **never invent, adjust or link facts yourself.*
 
 Language: this skill is not tied to any language. Talk to the user and write registers, questions, reports, tree notes and status tags in the user's language (or the language their existing tree already uses). The tags and labels below are given in English: translate each one once at the start, save the wording in `conventions.md` and use exactly that wording for the whole project.
 
-Rules version: **1.3**. `conventions.md` records which rules version the tree was last brought to (see Stage 1b).
+Rules version: **1.4**. `conventions.md` records which rules version the tree was last brought to (see Stage 1b).
 
 ## Stage 0. Resume or start
 Before anything else, find out whether earlier work exists:
@@ -24,13 +24,14 @@ Before anything else, find out whether earlier work exists:
 ## Stage 1. Initialization
 
 ### 1a. No tree yet
-Interview the user, one short block of questions at a time:
+Interview the user, one short block of questions at a time. Suggest talking to the oldest relatives first: they hold the most and the least time.
 - The closest relatives they know: parents, grandparents, great-grandparents, their siblings.
 - Surnames on every line, including maiden names.
 - Dates (even approximate) of birth, marriage, death.
 - Places where these people lived or might have lived: village/town, district, region, country.
 - Religion/confession if known (it decides which parish books to search).
 - Where each fact comes from: a document they hold, or what relatives said. For what relatives said, ask who exactly told it (see Oral accounts).
+- Documents kept at home by them or their relatives: certificates of birth, marriage and death, passports (including old internal passports), military cards, work record books, diplomas, archive certificates, letters, photos with writing on the back, gravestones. Ask for photos or scans. Each one is a source: cite it like any record, naming who keeps it.
 
 ### 1b. A tree already exists
 Read the tree (file, GEDCOM, online tree, or the user's description), then bring it to one format before researching further.
@@ -43,10 +44,12 @@ Read the tree (file, GEDCOM, online tree, or the user's description), then bring
 - facts with no tag and no source (ask the user how each is known);
 - names not in the agreed form (patronymics, married surnames in the surname field, "?" or "unknown" as a name);
 - dates not in the agreed form, Julian dates without [O.S.];
-- places not in the form the tree's platform needs (see Places), modern names in brackets, "to verify" notes, the same place written in different ways;
+- places not in the agreed form (see Places), modern names in brackets, "to verify" notes, the same place written in different ways;
 - citations not in the agreed format, and citations pointing to working files;
-- people born over 100 years ago not marked deceased;
+- people born over 110 years ago not marked deceased (see What goes into the tree);
 - possible duplicates (flag only, never merge).
+
+**Back up first.** Before the first change, and before any later batch of changes, ask the user to make a full GEDCOM export of the tree and keep it with the date in its name. On MyHeritage the user requests the export in the tree's settings and the download link comes to the account's email. Don't start changing until the user confirms the backup exists.
 
 **Ask, then change.** Show the report and get the user's yes for each category separately. Then change in small batches, re-read each profile after saving, and write every change as "before → after" with the profile in `normalization-log.md`, so any change can be undone.
 
@@ -59,11 +62,12 @@ Read the tree (file, GEDCOM, online tree, or the user's description), then bring
 Then:
 - List people with missing basic facts (birth, marriage, death dates and places, parents, spouse) and ask the user about them.
 - For each existing fact without a source ask how reliable it is: from a document, or from relatives (and from whom). Mark it accordingly.
+- Ask about documents kept at home, as in 1a.
 - Don't ask what the tree already clearly states.
 
 ### 1c. Set up the workspace
 - Ask where to keep registers: local files (default) or Google Drive (docs/sheets). Use what the user picks.
-- Create `conventions.md`: the user's language and the exact wording of each tag, the date format for registers, the language of place names, the archive abbreviations used in citations, where the working files are kept, the rules version and the normalization record (Stage 1b).
+- Create `conventions.md`: the user's language and the exact wording of each tag, the date format for registers, the language of place names, which name goes in the place field on MyHeritage (historical by default, see Places), the archive abbreviations used in citations, where the working files are kept, the rules version and the normalization record (Stage 1b).
 - Create a source catalogue (`source-catalogue.md`), a shared surname index (`surname-index.md`), a place list (`places.md`, see Places) and a questions file (`questions.md`). Create a register per branch (`<surname>-register.md`) once branches are agreed in Stage 2.
 - Online trees (MyHeritage, etc.) and Google Drive need a matching connector, browser access or the user's own login. If you have none, ask the user to export or share the data.
 
@@ -76,7 +80,7 @@ Then:
 
 ### Plan each research question
 Before searching for a person, write a short plan in the branch register:
-- The question, specific and answerable (e.g. "Who were Fedot Chubysh's parents?").
+- The question, specific and answerable (e.g. "Who were Ivan Koval's parents?").
 - What is already known, with sources.
 - Which sources could answer it, in priority order (by place history, see Stage 3).
 - What will count as proof.
@@ -120,6 +124,14 @@ Then add sources by country and period. Starting points, not a complete list:
 Search the web for the right regional archive if the place isn't covered above.
 
 ### Access
+Recent civil records (births, marriages, deaths) sit with the civil registry office, not the archive, and are usually issued only to the person, close relatives or their representatives, with proof of kinship. After a period set by each country's law they move to the state archive and become open for research. Check the period before searching, and for recent records prepare a request from a relative. Periods for the main countries of this skill, from the end of the year of the record:
+- **Ukraine:** 75 years with the civil registry office (ДРАЦС), then the regional state archive. Records in the state register can also be requested through any ДРАЦС office or Diia, with proof of kinship.
+- **Poland:** births 100 years, marriages and deaths 80 years with the USC, then the state archive (Prawo o aktach stanu cywilnego, art. 28).
+- **Russia:** 100 years with ZAGS, then the state archive (Federal law 143-FZ, art. 77).
+- **Germany:** births 110 years, marriages 80, deaths 30 with the Standesamt, then the archives (PStG § 5).
+- **Czechia:** after births 100 years, marriages 75, deaths 30 anyone may search the books without proving kinship.
+- Other countries: check the civil registry law or the national archive's site before searching.
+
 If a source needs an account, a subscription or a visit, look for legal routes: a free copy of the same scans on an official site or FamilySearch, the user's own login, a FamilySearch affiliate library, or a written request to the archive (offer to draft it). Don't get around paywalls, log-ins or site terms. Tell the user what needs their own access.
 
 ### Build the source catalogue
@@ -146,13 +158,14 @@ When a direct line breaks off, research the FAN circle: family (siblings, in-law
 
 ### Read carefully
 - If a scan is hard to read, give the reading with its uncertainty ("Paraska or Praskovia?") rather than a guess presented as fact. If the environment allows, save a screenshot of that part of the record and attach it to the register entry.
+- Readings that decide identity, a relationship, a name or a date: show the user the screenshot next to your reading, so they can check it. Machine reading of old handwriting makes mistakes.
 - For dates before calendar reform, note whether the date is Julian or Gregorian (see Data format, Dates).
 - Note each source's limits: missing years, torn pages, books without the mother's maiden name. Report "not online" or "page missing" instead of "not found".
 
 ### Weigh the evidence
 For each record used as evidence, note in the register:
 - **Source:** original (scan of the parish book), derivative (index, transcription, later copy, another person's tree) or authored (published genealogy).
-- **Information:** primary (recorded at the time by someone who knew, e.g. the baptism entry for a birth date) or secondary (recorded later or from hearsay, e.g. age at death, birth date in a later passport). An original record can carry secondary information.
+- **Information:** primary (recorded at the time by someone who knew, e.g. the baptism entry for a birth date), secondary (recorded later or from hearsay, e.g. birth date in a later passport) or undetermined (the record doesn't show who gave it, e.g. age at death in a burial entry, or a fact in a tree without sources). An original record can carry secondary or undetermined information.
 - **Evidence:** direct (states the fact), indirect (implies it only together with other records) or negative (an expected entry is missing from a book that is complete for that period).
 Weigh by quality, not count: one original record with primary information outweighs several derivatives that repeat each other.
 
@@ -160,10 +173,15 @@ Weigh by quality, not count: one original record with primary information outwei
 
 ### Branch register (`<surname>-register.md` or a Drive doc/sheet)
 - Record ALL bearers of the surname found in any source, even with no known link to the tree yet.
-- Every fact carries a full citation (see Data format, Citations). If the record was found through an index or another tree, cite both the index and the original scan.
-- For every identification (same person, surname change, parent-child) write the reasoning: which records, what matches, what conflicts. For anything rated probable or hypothesis, write it as a short proof argument: the question, evidence for, evidence against and gaps, how each conflict is explained, the conclusion and its level.
+- Every fact carries a full citation (see Data format, Citations). Cite only what you actually saw: if the record was found through an index and you opened the scan, cite both; if you saw only the index, cite only the index (a derivative source), and the fact isn't proven until the scan is checked.
+- For every identification (same person, surname change, parent-child) write the reasoning: which records, what matches, what conflicts, and which namesakes were ruled out. For a proven link one or two lines are enough. For anything rated probable or hypothesis, write it as a short proof argument: the question, evidence for, evidence against and gaps, how each conflict is explained, the conclusion and its level.
+- For records an identification or relationship rests on, add a word-for-word transcription in the record's language (mark unclear words with [?]) and a translation. Other records need only the extracted facts.
 - Give each fact and identification one confidence level. These are the same levels as the status tags in the tree, with the same words:
-  - **Proven:** a record states it directly, or several records agree with no conflict; the available sources were searched reasonably exhaustively, every fact is cited and every conflict is resolved (Genealogical Proof Standard). No tag in the tree.
+  - **Proven:** follows the Genealogical Proof Standard: the available sources were searched reasonably exhaustively, every fact is cited and every conflict is resolved. In practice:
+    - A fact about a person already identified (a date, residence, occupation): one original record with primary information that no other record contradicts.
+    - An identity or relationship (this Ivan is that Ivan, these are his parents): a record links the people directly, and the books searched for that place and period show no other candidate with the same name, or every such candidate was ruled out by dates, house number, spouse, godparents or other records. Write the reasoning in the register (see above). Only a link with a namesake who can't be ruled out drops to probable.
+    - A proven conclusion can be reopened if new evidence contradicts it.
+    No tag in the tree.
   - **Probable:** strong match but some gap or conflict. Tag [PROBABLE].
   - **Hypothesis:** possible, not shown by records. Tag [HYPOTHESIS].
   - **Eyewitness:** oral account from someone who witnessed it, not confirmed by a record. Tag [EYEWITNESS].
@@ -183,6 +201,7 @@ Example entry (fictional):
   Parents: Mykhailo Koval, farmer, house no. 15, and Anna (née Senyk).
   Godparents: Petro Senyk, Maria Senyk. Midwife: Kateryna Hnatyshyn.
   Note: godfather's surname hard to read (Senyk or Senko), screenshot attached.
+  Transcription (Latin, as written): "Joannes ... parentes Michael Kowal agricola ..." Translation: "Ivan ... parents Mykhailo Koval, farmer ..."
 - Identification: likely the Ivan in the user's tree. Name, father's name, village match;
   tree says b. 1873. Confidence: probable. Discrepancy flagged.
 ```
@@ -190,15 +209,17 @@ Example entry (fictional):
 ### Source catalogue (`source-catalogue.md`)
 One file for the whole project. For each book/collection: where it is, years, which surnames were searched in it, what share was read (e.g. "1850-1870 fully, 1871-1890 births only"), negative results (searched, nothing found), and the date checked. Don't re-read what is already done unless the user asks. Together with the registers, this lets any later session continue without repeating work.
 
+A separate section of the catalogue logs searches in indexes and databases (Geneteka, FamilySearch, Inspector Duck and the like): the date, the database, the exact query with every name variant tried, the filters (place, years, record type) and the result, including "nothing found". Check this log before searching again.
+
 ## What goes into the tree
 - Facts and relationships rated **proven**, each with its original source (the record itself, not a register). Small confirmed details count too: godparent, witness, surety, residence, occupation, house number, religion, cause of death.
 - Probable links and hypotheses go in only with the user's agreement and their tag. Otherwise they stay in the register.
 - Disproven links never go in. If one is already in the tree, show the user the reasoning and ask before removing it.
 - Oral accounts go in with the user's agreement, as Oral accounts says.
-- Data that comes only from the user's own online trees (e.g. their FamilySearch tree) without a record counts as oral: tag [FROM RELATIVES] unless a record backs it.
+- Data that comes only from the user's own online trees (e.g. their FamilySearch tree) without a record: ask the user where it came from. If from relatives, tag it as Oral accounts says. If the origin is unknown, tag it [HYPOTHESIS] and note "from the tree, no source".
 - If a record contradicts relatives' memory (e.g. a different wife's name), keep both versions on one profile until records show they are different people.
 - Never merge people just because names match.
-- Mark people born over 100 years ago with no further data as deceased, so their profiles aren't hidden as living.
+- Mark as deceased people born over 110 years ago, with no marriage or child in the last 95 years, so their profiles aren't hidden as living (the same rule FamilySearch uses). Note in the description that no death date is known.
 - After each save in an online tree (MyHeritage, etc.), re-read the profile to confirm it saved. Work at a calm pace to avoid rate limits.
 
 ### Oral accounts
@@ -243,13 +264,13 @@ The same rules for every tree and every register, so the tree reads one way and 
 ### Places
 Which name goes in the place field depends on where the tree is kept.
 
-**FamilySearch, GEDCOM and registers:** the place as it was at the date of the record: historical name, then district/county, province and the state of that time. Example: "Zhovkva, Zhovkva county, Galicia, Austria-Hungary". Write the historical name in the language chosen in `conventions.md`. Don't put the modern name in brackets in the place field: write it as a separate line in the fact's description, e.g. "Now: Zhovkva, Lviv oblast, Ukraine" (in the user's language).
+**Default, for every tree and register:** the place as it was at the date of the record: historical name, then district/county, province and the state of that time. Example: "Zhovkva, Zhovkva county, Galicia, Austria-Hungary". Write the historical name in the language chosen in `conventions.md`. Don't put the modern name in brackets in the place field: write it as a separate line in the fact's description, e.g. "Now: Zhovkva, Lviv oblast, Ukraine" (in the user's language).
 
-**MyHeritage:** the modern place in the place field, in the standard form MyHeritage suggests, so its map shows the place and its place tools can check and fix names across the tree. Write the historical place with its units of that time as a separate line in the fact's description, e.g. "Then: Zhovkva, Zhovkva county, Galicia, Austria-Hungary".
+**MyHeritage, only if the user asks:** MyHeritage's map and place tools work only with modern names. If the user wants the map, put the modern place in the place field, in the standard form MyHeritage suggests, and the historical place as a separate line in the description, e.g. "Then: Zhovkva, Zhovkva county, Galicia, Austria-Hungary". Record the choice in `conventions.md` and keep it for the whole tree.
 
 For all trees:
 - Check the administrative belonging yourself against the place's history before writing it; never leave notes like "to verify" in the place field.
-- `places.md` keeps one exact string for each place and period, with the years it applies, the spellings in other languages and the modern name in MyHeritage's form. Copy the strings from there, so the same village is always written the same way.
+- `places.md` keeps one exact string for each place and period, with the years it applies, the spellings in other languages and the modern name (in MyHeritage's form if the tree is there). Copy the strings from there, so the same village is always written the same way.
 
 ### Citations
 - From specific to general: the record (type, date, names, record number), the book (archive, reference, years, parish), frame/page, a direct URL to that frame, and the date accessed.
@@ -261,9 +282,16 @@ For all trees:
 - Never cite or link them as a source in anything published or shared: an online tree, a GEDCOM, a report or article for relatives or others. Cite the original record instead, as Citations says.
 - This covers source fields and notes on tree profiles too: no "see register", "per source catalogue" or links to working files.
 
+## DNA
+- DNA matches are clues, like other people's trees. A relationship counts as proven by DNA only together with records that support it, and only when the shared amount fits the proposed relationship.
+- A match's tree is another person's tree: nothing goes into the tree from it until a record confirms it.
+- Ask a living relative to test only with their informed consent, and don't share anyone's DNA results or match list without their permission.
+- When DNA is used for a conclusion, cite it: the test company, whose test, the match, the shared amount and the date viewed.
+
 ## Living people
 - Don't research living people beyond the basic facts the tree needs (name, birth year, parents, spouse).
 - Keep their data out of anything shared or published unless the user says so.
+- Before publishing or sharing, discuss sensitive facts with the user when the person's children or other close relatives may be alive: birth outside marriage, adoption, repression, illness, a criminal record.
 
 ## Questions for relatives
 - Keep unconfirmed candidates and gaps the archives can't close in `questions.md`, each with a link to the record and one specific question.

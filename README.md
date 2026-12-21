@@ -6,8 +6,8 @@ The skill is written in English but is not tied to any language: Claude talks to
 
 ## What it does
 
-- Asks what you already have: an existing tree, earlier registers and source catalogues, or just what you remember about relatives.
-- Brings an existing tree to one data format before researching: names, dates, places, citations and status tags. It audits the tree without changing it, asks you per category, changes only how facts are written (never what they say) and logs every change so it can be undone. It remembers which rules version the tree was brought to, so it doesn't repeat the work.
+- Asks what you already have: an existing tree, earlier registers and source catalogues, documents kept at home, or just what you remember about relatives.
+- Brings an existing tree to one data format before researching: names, dates, places, citations and status tags. It asks you for a GEDCOM backup first, audits the tree without changing it, asks you per category, changes only how facts are written (never what they say) and logs every change so it can be undone. It remembers which rules version the tree was brought to, so it doesn't repeat the work.
 - Checks how reliable each existing fact is (document, eyewitness or family account, and who told it).
 - Researches one surname branch at a time.
 - Before searching a place, learns its history: which states it belonged to, old names, parishes by confession. Then picks sources for each period.
@@ -15,8 +15,10 @@ The skill is written in English but is not tied to any language: Claude talks to
 - Searches all name forms: Cyrillic and Latin, Latin/Polish/German/Russian church forms, folk names, clerk errors, surname changes.
 - Writes a short plan for each research question: what is known, which sources could answer it, what will count as proof.
 - When a direct line breaks off, searches the person's family, godparents, witnesses and neighbours.
-- Rates every record as evidence (original or derivative source, primary or secondary information, direct, indirect or negative evidence) and writes a short proof argument for anything not yet proven.
-- Keeps a register per branch with full archive citations and links to scans, a source catalogue of what has been checked (including searches that found nothing), and a questions file for relatives.
+- Rates every record as evidence (original or derivative source, primary, secondary or undetermined information, direct, indirect or negative evidence) and follows the Genealogical Proof Standard: a family link counts as proven only when a record states it and every namesake has been ruled out.
+- Cites only what it actually saw: a fact found only in an index stays unproven until the scan is checked.
+- Keeps a register per branch with full archive citations and links to scans, a source catalogue of what has been checked, with a log of database searches (including searches that found nothing), and a questions file for relatives.
+- Treats DNA matches as clues that need records, and knows when recent civil records move from registry offices to archives in Ukraine, Poland, Russia, Germany and Czechia.
 - Puts only proven facts into the tree, each cited to the original record. Hypotheses and family accounts are marked with status tags and added only with your agreement. A fact with no tag is proven.
 
 ## Install
@@ -63,7 +65,7 @@ Claude will ask questions first, then propose a plan.
 | --- | --- |
 | `<surname>-register.md` | Every bearer of the surname found, with citations and identification reasoning |
 | `surname-index.md` | All surnames across registers |
-| `source-catalogue.md` | Books and collections checked, years, surnames, how much was read |
+| `source-catalogue.md` | Books and collections checked, years, surnames, how much was read, and a log of database searches |
 | `questions.md` | Questions for relatives, each linked to a record |
 | `conventions.md` | The project's language, tag wording, formats, rules version and when the tree was last normalized |
 | `places.md` | One exact string for each place and period, with other spellings and the modern name |
