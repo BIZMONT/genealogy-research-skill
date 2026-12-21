@@ -7,15 +7,17 @@ The skill is written in English but is not tied to any language: Claude talks to
 ## What it does
 
 - Asks what you already have: an existing tree, earlier registers and source catalogues, or just what you remember about relatives.
-- Checks how reliable each existing fact is (document or family account).
+- Brings an existing tree to one data format before researching: names, dates, places, citations and status tags. It audits the tree without changing it, asks you per category, changes only how facts are written (never what they say) and logs every change so it can be undone. It remembers which rules version the tree was brought to, so it doesn't repeat the work.
+- Checks how reliable each existing fact is (document, eyewitness or family account, and who told it).
 - Researches one surname branch at a time.
 - Before searching a place, learns its history: which states it belonged to, old names, parishes by confession. Then picks sources for each period.
+- Takes every fact a record gives (occupation, house number, religion, cause of death, godparents), not only the main event.
 - Searches all name forms: Cyrillic and Latin, Latin/Polish/German/Russian church forms, folk names, clerk errors, surname changes.
 - Writes a short plan for each research question: what is known, which sources could answer it, what will count as proof.
 - When a direct line breaks off, searches the person's family, godparents, witnesses and neighbours.
 - Rates every record as evidence (original or derivative source, primary or secondary information, direct, indirect or negative evidence) and writes a short proof argument for anything not yet proven.
 - Keeps a register per branch with full archive citations and links to scans, a source catalogue of what has been checked (including searches that found nothing), and a questions file for relatives.
-- Puts only proven facts into the tree, each cited to the original record. Hypotheses and family accounts are marked with status tags and added only with your agreement.
+- Puts only proven facts into the tree, each cited to the original record. Hypotheses and family accounts are marked with status tags and added only with your agreement. A fact with no tag is proven.
 
 ## Install
 
@@ -63,6 +65,9 @@ Claude will ask questions first, then propose a plan.
 | `surname-index.md` | All surnames across registers |
 | `source-catalogue.md` | Books and collections checked, years, surnames, how much was read |
 | `questions.md` | Questions for relatives, each linked to a record |
+| `conventions.md` | The project's language, tag wording, formats, rules version and when the tree was last normalized |
+| `places.md` | One exact string for each place and period, with other spellings and the modern name |
+| `normalization-log.md` | Every change made when bringing the tree to the format, before and after |
 
 You can keep them as local files or in Google Drive. These are working notes, not sources: the skill never cites or links them in a published tree, GEDCOM or report, only the original records.
 
