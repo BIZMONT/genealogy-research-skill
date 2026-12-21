@@ -170,7 +170,10 @@ One file for the whole project. For each book/collection: where it is, years, wh
 - After each save in an online tree (MyHeritage, etc.), re-read the profile to confirm it saved. Work at a calm pace to avoid rate limits.
 
 ### Status tags
-Mark the status of each deceased person and each unproven fact with a tag in square brackets at the start of the biography or fact description, so it is visible at a glance. Use exactly these tags:
+Mark the status of each unproven fact with a tag in square brackets at the start of the fact description (or of its note, if the description is empty), so it is visible at a glance. Rules:
+- Every fact of a deceased person that has no citation of a record (or of a gravestone photo, which counts as a document) gets a tag, in every generation, not only the oldest ones. Check the whole tree for untagged facts, not just the format of existing tags.
+- A person with no facts at all, only a name and no cited source, gets the tag at the start of the biography instead (e.g. "[FROM RELATIVES] Known only by name from relatives; no record found."). Otherwise don't put a bare tag in the biography: the status lives on the facts.
+Use exactly these tags:
 - [DOCUMENT]: proven by a cited record.
 - [PROBABLE]: probable.
 - [HYPOTHESIS]: hypothesis.
