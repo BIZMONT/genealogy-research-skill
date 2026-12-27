@@ -11,7 +11,7 @@ Core rule for the whole process: **never invent, adjust or link facts yourself.*
 
 Language: this skill is not tied to any language. Talk to the user and write working sheets, questions, reports, tree notes and status tags in the user's language (or the language their existing tree already uses). The tags and labels below are given in English: translate each one once at the start, save the wording in the Settings tab of the tree's research sheet (see Recording) and use exactly that wording for the whole project.
 
-Rules version: **1.6** (1.6 adds only research steps, so a tree normalized to 1.4 or 1.5 needs no new audit). The Settings tab records which rules version the tree was last brought to (see Stage 1b).
+Rules version: **1.7** (since 1.5 only research steps and the rule on exact links changed: a tree or sheet normalized to 1.4 or later needs only a check of its citations and links, see Citations). The Settings tab records which rules version the tree was last brought to (see Stage 1b).
 
 ## Stage 0. Resume or start
 Before anything else, find out whether earlier work exists:
@@ -45,7 +45,8 @@ Read the tree (file, GEDCOM, online tree, or the user's description), then bring
 - names not in the agreed form (patronymics, married surnames in the surname field, "?" or "unknown" as a name);
 - dates not in the agreed form, Julian dates without [O.S.];
 - places not in the agreed form (see Places), modern names in brackets, "to verify" notes, the same place written in different ways;
-- citations not in the agreed format, and citations pointing to working files;
+- citations not in the agreed format, citations pointing to working files, and links that open a whole book instead of the page;
+- facts in the tree without a source, though the sheet has the record;
 - people born over 110 years ago not marked deceased (see What goes into the tree);
 - possible duplicates (flag only, never merge).
 
@@ -193,9 +194,12 @@ Don't:
 - open a Commons "File:" page or a viewer page when the picture itself has an address.
 
 **Where the pictures come from.**
-- **By default, a file on the computer the session runs on.** Download the book once, one book at a time, and check free disk space first. Cut pages, page parts and 2x2 sheets from the PDF with a short script (e.g. Python with PyMuPDF) and open only those pictures. In a test on one page this took about 4,500 tokens against about 15,100 through a browser, and all 7 people checked had the right names and ages. Once the rows are written, the PDF can be deleted (with the user's agreement) if it can be downloaded again.
-- **Otherwise the browser.** Open the direct picture address (on Commons, the page's 3840px thumbnail), with one screenshot of the page and one of the region needed. Write addresses in plain letters, not %-codes.
-- A copy on a cloud drive alone may not make a book readable: a connector may refuse large files (Google Drive's did over 10 MB). Check Scans and the catalogue before downloading a book again.
+- **By default, the tree's Scans folder on the user's Drive, read on their computer.** With Google Drive for desktop, the Drive is an ordinary folder there (e.g. `G:\My Drive\Genealogy Research\My Tree\Scans`), and a session running on that computer opens the PDFs straight from it. First look whether the book is already there. If not, download it once, straight into Scans, one book at a time; name the file with the archive reference, place and years, and wait until it has synced. Keep the books: they are the user's own archive, so never delete them from Scans.
+- **How to read the file.** Cut pages, page parts and 2x2 sheets from the PDF with a short script (e.g. Python with PyMuPDF) into a temporary local folder and open only those pictures. In a test on one page this took about 4,500 tokens against about 15,100 through a browser. A book read from Drive takes about its own size in Drive's cache on the computer, so check free disk space before large books.
+- **No Drive on the computer:** download the book to a local working folder, then move it to Scans, or keep it there if there is no Drive.
+- **Otherwise the browser**, for books that can't be downloaded. Open the direct picture address (on Commons, the page's 3840px thumbnail), with one screenshot of the page and one of the region needed. Write addresses in plain letters, not %-codes.
+- A Drive connector alone may not make a book readable: it may refuse large files (over 10 MB in our case). Use the computer.
+- The scan in Scans is a working copy. Cite the archive and the public online page, never the Drive file (see Working files are not sources).
 
 **Sessions.** Every step rereads the whole conversation, so a long session costs more than the scans. Start a new session or helper for each archive file (book), not for each page. Give it the place, the years, the surnames with variants, the sheet's columns and this section. Open several pictures in one step. It writes its rows to a file as it goes and returns only a short summary: found, in doubt, what was read, what is left.
 
@@ -227,7 +231,7 @@ Genealogy Research/                 folder
   <Tree>/                           folder per tree, e.g. "My Tree"
     <Tree> Research                 spreadsheet: everything about this tree
     <Tree> Proofs                   doc: research plans' long text, proof arguments, transcriptions
-    Scans/                          screenshots of record parts
+    Scans/                          downloaded books (PDF) and screenshots of record parts
     Backups/                        dated GEDCOM exports
 ```
 
@@ -267,8 +271,8 @@ One tree is one research. **Sources and Places** holds what exists in archives a
 | Date | Date of the event, as Data format, Dates says. |
 | Village/parish | Place string from the Places tab, with house number if given. |
 | Role | Role of this person in the record: child, father, mother, bride, godparent, witness, deceased, head of household, ... |
-| Archive and reference | Full citation, as Data format, Citations says. |
-| Link | Direct URL to the frame or page. |
+| Archive and reference | Full citation with the frame or page and the record number, as Data format, Citations says. |
+| Link | Direct URL to the exact frame or page, never only to the book (see Data format, Citations). |
 | Evidence | Source, information, evidence: e.g. "original, primary, direct" (see Weigh the evidence). |
 | Status | Confidence level of the facts from this record, in the words from Settings. |
 | In tree | Added (date), to add, or not for the tree (and why). |
@@ -479,6 +483,9 @@ For all trees:
 
 ### Citations
 - From specific to general: the record (type, date, names, record number), the book (archive, reference, years, parish), frame/page, a direct URL to that frame, and the date accessed.
+- **The link must open the exact page, not the book.** A link to a whole file, book or viewer without a page is not finished. Use the form that holds the page: on Commons `.../wiki/File:NAME.pdf?page=N`, on FamilySearch the image's own `ark:/61903/3:1:...` address. If a site can't link to a page, link the book and write the image number in the citation, e.g. "image 129 (the site has no page links)".
+- **The citation must name the exact record:** the entry, household or line number as written, and the side of the page or its part if there is no number. Open the link and check that the record is there before saving the row.
+- **A fact goes into the online tree together with its source:** the citation and the exact link go in the source of that fact itself, not only in the sheet or the person's notes. If the link or the record number is missing, finish it in the sheet first. After saving, re-read the profile and check that the source is there.
 - Keep each archive's own reference system, so the file can be ordered: fond-opys-sprava-folio for archives of the former USSR, written with the tree's language abbreviations (in Ukrainian: ф., оп., спр., арк.); the archives' own systems for Polish, Austrian, German and other archives (e.g. zespół and sygnatura in Poland).
 - Use the same archive abbreviations throughout; keep the list in the Archives tab of the Sources and Places sheet.
 

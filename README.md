@@ -13,10 +13,11 @@ The skill is written in English but is not tied to any language: Claude talks to
 - Before searching a place, learns its history: which states it belonged to, old names, parishes by confession, wars, deportations and emigration. Then lists the potential sources for each region and period, beyond parish books: censuses and revision lists, confession lists, cadastres and land books, books of residents, household books, military and casualty records, resettlement lists, repression files, books of memory. Each source says what it could give and why it fits. The list grows when the tree reaches a new state, a war, a deportation, an emigration or another confession.
 - Takes every fact a record gives (occupation, house number, religion, cause of death, godparents), not only the main event.
 - Searches all name forms: Cyrillic and Latin, Latin/Polish/German/Russian church forms, folk names, clerk errors, surname changes.
-- Reads scans cheaply: checks its log and indexes first, finds the page on small pictures, reads names and ages only from a zoomed-in entry, prefers a book downloaded to your computer over the browser, and starts a new session for each book.
+- Reads scans cheaply: checks its log and indexes first, finds the page on small pictures, reads names and ages only from a zoomed-in entry, reads books from the Scans folder on your Google Drive through your computer (the browser is a fallback), and starts a new session for each book.
 - Writes a short plan for each research question: what is known, which sources could answer it, what will count as proof.
 - When a direct line breaks off, searches the person's family, godparents, witnesses and neighbours.
 - Rates every record as evidence (original or derivative source, primary, secondary or undetermined information, direct, indirect or negative evidence) and follows the Genealogical Proof Standard: a family link counts as proven only when a record states it and every namesake has been ruled out.
+- Links every fact to the exact page and names the record, in the sheet and in the online tree.
 - Cites only what it actually saw: a fact found only in an index stays unproven until the scan is checked.
 - Keeps one research spreadsheet per tree on Google Drive: a tab per branch with a row per record and full archive citations, an index of people, a log of books read and database searches (including searches that found nothing), questions, settings and a change log. A shared sheet of places, potential sources and archive catalogue is reused by every tree.
 - Treats DNA matches as clues that need records, and knows when recent civil records move from registry offices to archives in Ukraine, Poland, Russia, Germany and Czechia.
@@ -70,7 +71,7 @@ Genealogy Research/
   <Tree>/
     <Tree> Research         Index, a tab per branch, Searches, Questions, Settings, Change Log
     <Tree> Proofs           proof arguments and transcriptions
-    Scans/                  screenshots of records
+    Scans/                  downloaded books and screenshots of records
     Backups/                dated GEDCOM exports
 ```
 
