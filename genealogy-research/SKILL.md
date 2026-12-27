@@ -11,7 +11,7 @@ Core rule for the whole process: **never invent, adjust or link facts yourself.*
 
 Language: this skill is not tied to any language. Talk to the user and write working sheets, questions, reports, tree notes and status tags in the user's language (or the language their existing tree already uses). The tags and labels below are given in English: translate each one once at the start, save the wording in the Settings tab of the tree's research sheet (see Recording) and use exactly that wording for the whole project.
 
-Rules version: **1.5**. The Settings tab records which rules version the tree was last brought to (see Stage 1b).
+Rules version: **1.6** (1.6 adds only research steps, so a tree normalized to 1.4 or 1.5 needs no new audit). The Settings tab records which rules version the tree was last brought to (see Stage 1b).
 
 ## Stage 0. Resume or start
 Before anything else, find out whether earlier work exists:
@@ -176,6 +176,30 @@ In each record read everyone, not just the main names: parents, godparents, witn
 Take every fact a record gives, not only the event it is about. A baptism entry, for example, can give the parents' occupation and social status, religion, house number and hamlet, the parents' own origin, the midwife and the godparents; a death entry gives age, cause of death, residence and survivors. Record each in the record's row (Note) with the citation, and add each to the tree for the people of the tree (as an occupation, residence, religion or note).
 
 When a direct line breaks off, research the FAN circle: family (siblings, in-laws), associates (godparents, witnesses, sureties) and neighbours (same house number, hamlet or street). Their records often name the missing person, their parents or where they came from.
+
+### Read scans cheaply
+Read in this order and stop at the first step that answers the question.
+
+1. **Check what is done.** Searches, then the Archive Catalogue. Never reopen a book listed as read for the same surnames.
+2. **Indexes and descriptions, no scans.** Geneteka and other indexes, Inspector Duck, archive descriptions, tables of contents. An index entry says which page to open; it is not proof.
+3. **Existing machine text, if any.** Many scanned PDFs have none, so first check for a text layer (or, on Drive, search for a word that must be in the file). If there is text, search it for each surname by a short stem and its variants in every script the book uses; on Drive use `fullText contains '...'`. To find the page, search the text with a script, without reading it whole. A hit says where to look. No hit proves nothing.
+4. **Find the page.** Put four pages in one 2x2 picture, about 760 px wide each, and step through the book (e.g. every 20th page, then closer) to find the village, year and section. A village is often named only on the first page of its section, so look for headings. Never read names or ages from these.
+5. **Read the whole page** at about 1000 px on the long side, one two-page spread per picture. This finds the household or entry.
+6. **Zoom in on the entry** (only its rows, with the name, age and remark columns) before writing anything down. Every name, patronymic, surname, age and date that goes into the sheet is read from the zoomed picture. If it is still in doubt, zoom in once more on that word, then mark it (?).
+
+Don't:
+- open a whole page at 2000 px: it costs about four times as much as step 5 and read no better in a small test;
+- read names or ages from a small picture of the page: at 600 px per spread over a third came out wrong or unreadable, and a wrong age can come without any sign of doubt;
+- open a Commons "File:" page or a viewer page when the picture itself has an address.
+
+**Where the pictures come from.**
+- **By default, a file on the computer the session runs on.** Download the book once, one book at a time, and check free disk space first. Cut pages, page parts and 2x2 sheets from the PDF with a short script (e.g. Python with PyMuPDF) and open only those pictures. In a test on one page this took about 4,500 tokens against about 15,100 through a browser, and all 7 people checked had the right names and ages. Once the rows are written, the PDF can be deleted (with the user's agreement) if it can be downloaded again.
+- **Otherwise the browser.** Open the direct picture address (on Commons, the page's 3840px thumbnail), with one screenshot of the page and one of the region needed. Write addresses in plain letters, not %-codes.
+- A copy on a cloud drive alone may not make a book readable: a connector may refuse large files (Google Drive's did over 10 MB). Check Scans and the catalogue before downloading a book again.
+
+**Sessions.** Every step rereads the whole conversation, so a long session costs more than the scans. Start a new session or helper for each archive file (book), not for each page. Give it the place, the years, the surnames with variants, the sheet's columns and this section. Open several pictures in one step. It writes its rows to a file as it goes and returns only a short summary: found, in doubt, what was read, what is left.
+
+**Helpers read blind.** Give the surnames to look for, never the expected answer (age, father's name, date). Ask for the text as written, (?) for doubt and [illegible] instead of a guess. When a reading differs from the sheet, zoom in again before changing anything.
 
 ### Read carefully
 - If a scan is hard to read, give the reading with its uncertainty ("Paraska or Praskovia?") rather than a guess presented as fact. If the environment allows, save a screenshot of that part of the record in the tree's Scans folder and link it in the row's Note.
